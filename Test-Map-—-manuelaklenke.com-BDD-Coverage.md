@@ -1,6 +1,5 @@
-  ---                                                                                                   
-  # 🗺️  Test Map — manuelaklenke.com BDD Coverage                                                        
-                                                                                                        
+  ---                                                                                                                                                       
+                                                                                                  
   > Check this map before writing new tests to avoid duplicates. Update it whenever a new scenario is   
   added.                                                       
 
